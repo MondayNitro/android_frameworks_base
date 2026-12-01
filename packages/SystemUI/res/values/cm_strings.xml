@@ -76,6 +76,14 @@
     <string name="accessibility_quick_settings_heads_up_off">Heads up off.</string>
     <string name="accessibility_quick_settings_heads_up_on">Heads up on.</string>
 
+    <!-- Network mode QS tile -->
+    <string name="quick_settings_network_mode_label">Network mode</string>
+    <string name="quick_settings_network_mode_5g">5G</string>
+    <string name="quick_settings_network_mode_lte">LTE</string>
+    <string name="accessibility_quick_settings_network_mode_5g">Network mode: 5G</string>
+    <string name="accessibility_quick_settings_network_mode_lte">Network mode: LTE only</string>
+    <string name="accessibility_quick_settings_network_mode_unavailable">Network mode unavailable</string>
+
     <!-- PowerShare QS tile -->
     <string name="quick_settings_powershare_label">Wireless PowerShare</string>
     <string name="quick_settings_powershare_off_powersave_label">Wireless PowerShare off\nBattery saver</string>
